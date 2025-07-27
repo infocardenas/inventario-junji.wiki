@@ -19,7 +19,7 @@ El propósito de este espacio es centralizar todo el conocimiento necesario para
 * [[2.3 - Estructura del Código Fuente]]
 * [[2.4 - Autenticación y Autorización]]
 
-### 📖 Sección 3: Guías Prácticas (How-To Guides)
+### 📖 Sección 3: Guías Prácticas
 * [[3.1 - Cómo Añadir una Nueva Ruta/Endpoint]]
 * [[3.2 - Cómo Modificar la Base de Datos]]
 * [[3.3 - Cómo Ejecutar las Pruebas (Testing)]]
